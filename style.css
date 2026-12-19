@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+  font-family: sans-serif;
+}
+
+#score {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+canvas {
+  display: block;
+  background: #000000;
+  border: 2px solid #ffffff;
+}
